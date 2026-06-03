@@ -1,0 +1,6 @@
+{
+  "name": "Electric Social",
+  "description": "Chơi game nhóm online trong 60s: Ngón Tay Định Mệnh & Trivia siêu tốc",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
